@@ -1,2 +1,5 @@
-# Mapa-Cromatico-de-Identidade
-Este aplicativo representa visualmente a diversidade humana através da cor. Três dimensões — orientação, sexo e performance — são traduzidas em tonalidades, saturações e luminosidades vibrantes, criando uma assinatura cromática pessoal.
+# Qual é a sua cor? 🎨
+
+Brincadeira leve: você ajusta três controles — por quem se atrai, como se vê e seu jeitinho de se expressar — e ganha a sua corzinha. Sem resposta certa, só cor.
+
+É uma página única (`index.html`), sem dependências: é só abrir no navegador ou acessar pelo GitHub Pages do repositório.
